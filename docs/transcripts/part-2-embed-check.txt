@@ -1,0 +1,6 @@
+list of strings                        1 embedding(s) of [768]
+list of strings, gemini-embedding-001  2 embedding(s) of [768, 768]
+one Content, two parts                 1 embedding(s) of [768]
+one Content per text                   2 embedding(s) of [768, 768]
+task_type accepted; cosine with and without it: 1.0000
+length of a 768-number vector: 1.0000

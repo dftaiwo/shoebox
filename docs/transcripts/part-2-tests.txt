@@ -1,0 +1,7 @@
+$ uv run pytest -q
+............................................                             [100%]
+44 passed, 9 deselected in 0.35s
+
+$ uv run --env-file .env pytest -q -m live
+.........                                                                [100%]
+9 passed, 44 deselected in 13.62s

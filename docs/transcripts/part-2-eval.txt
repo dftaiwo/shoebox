@@ -1,0 +1,62 @@
+query                     keyword  meaning   hybrid
+coffee in October             0/1      1/1      1/1
+petrol                        0/3      3/3      3/3
+fuel for the car              3/3      3/3      3/3
+hotel in London               1/1      1/1      1/1
+flight to London              1/1      1/1      1/1
+taxi from Heathrow            1/1      1/1      1/1
+medicine                      0/2      2/2      2/2
+internet bill                 0/3      3/3      3/3
+books                         1/1      1/1      1/1
+electricity                   2/2      2/2      2/2
+movie night                   1/1      1/1      1/1
+groceries in London           1/1      1/1      1/1
+kettle                        3/3      3/3      3/3
+subscriptions                 3/5      5/5      5/5
+breakfast                     2/2      1/2      2/2
+ride to the airport           2/2      2/2      2/2
+jollof                        1/1      1/1      1/1
+laptop stand                  1/1      1/1      1/1
+mean recall@5                0.76     0.97     1.00
+mean reciprocal rank         0.75     0.97     0.93
+
+questions, run 1
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
+
+questions, run 2
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
+
+questions, run 3
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
+
+30/30 across 3 run(s)

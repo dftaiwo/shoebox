@@ -1,0 +1,48 @@
+r33 stored             gemini-3.5-flash-lite   2.6s  
+r20 stored             gemini-3.5-flash-lite   1.4s  
+r36 stored             gemini-3.5-flash-lite   1.1s  
+r01 stored             gemini-3.5-flash-lite   2.2s  
+r30 stored             gemini-3.5-flash-lite   0.9s  
+r05 stored             gemini-3.5-flash-lite   1.6s  
+r11 stored             gemini-3.5-flash-lite   1.3s  
+r39 stored             gemini-3.5-flash-lite   1.0s  
+r24 stored             gemini-3.5-flash-lite   1.4s  
+r09 stored             gemini-3.5-flash-lite   2.0s  
+r14 stored             gemini-3.5-flash-lite   1.5s  
+r02 stored             gemini-3.5-flash-lite   1.7s  
+r42 stored             gemini-3.5-flash-lite   1.2s  
+r21 stored             gemini-3.5-flash-lite   1.2s  
+r34 stored             gemini-3.5-flash-lite   0.9s  
+r06 stored             gemini-3.5-flash-lite   1.3s  
+r29 possible duplicate gemini-3.5-flash-lite   1.1s  
+r03 stored             gemini-3.5-flash-lite   1.3s  
+r37 stored             gemini-3.5-flash-lite   0.9s  
+r16 stored             gemini-3.5-flash-lite   1.4s  
+r12 stored             gemini-3.5-flash-lite   1.2s  
+r41 stored             gemini-3.5-flash-lite   0.9s  
+r27 stored             gemini-3.5-flash-lite   1.2s  
+r17 stored             gemini-3.5-flash-lite   1.1s  
+r19 stored             gemini-3.5-flash-lite   1.5s  
+r18 stored             gemini-3.5-flash-lite   1.8s  
+r28 stored             gemini-3.5-flash-lite   1.2s  
+r43 stored             gemini-3.5-flash-lite   1.1s  
+r22 stored             gemini-3.5-flash-lite   1.3s  
+r31 stored             gemini-3.5-flash-lite   1.0s  
+r44 possible duplicate gemini-3.5-flash-lite   1.0s  
+r25 stored             gemini-3.5-flash-lite   1.7s  
+r35 stored             gemini-3.5-flash-lite   0.9s  
+r15 stored             gemini-3.5-flash-lite   1.7s  
+r07 stored             gemini-3.5-flash-lite   1.5s  
+r38 stored             gemini-3.5-flash-lite   0.9s  
+r40 stored             gemini-3.5-flash-lite   0.9s  
+r04 stored             gemini-3.5-flash-lite   1.3s  
+r13 stored             gemini-3.5-flash-lite   1.1s  
+r08 stored             gemini-3.5-flash-lite   1.4s  
+r23 stored             gemini-3.5-flash-lite   1.5s  
+r10 stored             gemini-3.5-flash-lite   2.8s  
+r26 stored             gemini-3.5-flash-lite   1.7s  
+r45 not a receipt      gemini-3.5-flash-lite   0.8s  
+r32 stored             gemini-3.5-flash-lite   0.9s  
+
+45 stored in 78s; escalated to the strong model: none; needs review: none
+every stored field matches the truth

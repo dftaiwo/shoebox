@@ -1,6 +1,6 @@
 """Score search and analytics against answers computed from data/truth.json.
 
-    uv run --env-file .env python scripts/evaluate_search.py [--db shoebox.db]
+    uv run --env-file .env python scripts/evaluate_search.py [--runs 3] [--raw]
 
 The database must come from scripts/ingest_all.py, which keeps each
 receipt's file name, so rows can be matched back to the truth.
@@ -10,6 +10,7 @@ import argparse
 import asyncio
 import datetime as dt
 import json
+import sqlite3
 from collections import defaultdict
 from pathlib import Path
 
@@ -118,15 +119,10 @@ def matches(got: list[dict], want: dict) -> bool:
     )
 
 
-async def main(db_path: str) -> None:
-    db = store.connect(db_path)
-    truths = json.loads((DATA / "truth.json").read_text())
-    file_of = {
-        r["id"]: Path(r["filename"]).stem
-        for r in db.execute("SELECT id, filename FROM receipts")
-    }
-    print(f"{'query':<24}{'keyword':>9}{'meaning':>9}{'hybrid':>9}")
-    totals = defaultdict(float)
+async def searches(db, file_of) -> None:
+    methods = ("keyword", "meaning", "hybrid")
+    print(f"{'query':<24}" + "".join(f"{m:>9}" for m in methods))
+    recall, rr = defaultdict(float), defaultdict(float)
     for query, relevant in SEARCHES.items():
         k = 5
         results = {
@@ -136,20 +132,26 @@ async def main(db_path: str) -> None:
         }
         cells = []
         for name, ids in results.items():
-            found = {file_of[i] for i in ids} & set(relevant)
-            recall = len(found) / len(relevant)
-            totals[name] += recall
+            names = [file_of[i] for i in ids]
+            found = set(names) & set(relevant)
+            recall[name] += len(found) / len(relevant)
+            first = next(
+                (i for i, f in enumerate(names) if f in relevant), None
+            )
+            rr[name] += 0 if first is None else 1 / (first + 1)
             cells.append(f"{len(found)}/{len(relevant)}")
         print(f"{query:<24}" + "".join(f"{c:>9}" for c in cells))
     n = len(SEARCHES)
-    print(
-        f"{'mean recall@5':<24}"
-        + "".join(
-            f"{totals[m] / n:>9.2f}" for m in ("keyword", "meaning", "hybrid")
+    for label, score in (
+        ("mean recall@5", recall),
+        ("mean reciprocal rank", rr),
+    ):
+        print(
+            f"{label:<24}" + "".join(f"{score[m] / n:>9.2f}" for m in methods)
         )
-    )
 
-    print()
+
+async def questions(db, truths) -> int:
     right = 0
     for question, (keep, group, metric) in QUESTIONS.items():
         want = expected(truths, keep, group, metric)
@@ -168,9 +170,34 @@ async def main(db_path: str) -> None:
         right += ok
         print(f"{'ok  ' if ok else 'MISS'} {question}{note}")
     print(f"{right}/{len(QUESTIONS)} questions answered correctly")
+    return right
+
+
+async def main(db_path: str, runs: int, raw: bool) -> None:
+    db = sqlite3.connect(":memory:")
+    store.connect(db_path).backup(db)  # work on a copy
+    db.row_factory = sqlite3.Row
+    if raw:  # undo merchant clean-up: names exactly as the model read them
+        db.execute("UPDATE receipts SET merchant = merchant_raw")
+        print("merchant names as read, not canonical\n")
+    truths = json.loads((DATA / "truth.json").read_text())
+    file_of = {
+        r["id"]: Path(r["filename"]).stem
+        for r in db.execute("SELECT id, filename FROM receipts")
+    }
+    if not raw:
+        await searches(db, file_of)
+    total = 0
+    for i in range(runs):
+        print(f"\nquestions, run {i + 1}")
+        total += await questions(db, truths)
+    print(f"\n{total}/{runs * len(QUESTIONS)} across {runs} run(s)")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="shoebox.db")
-    asyncio.run(main(ap.parse_args().db))
+    ap.add_argument("--runs", type=int, default=1)
+    ap.add_argument("--raw", action="store_true")
+    a = ap.parse_args()
+    asyncio.run(main(a.db, a.runs, a.raw))

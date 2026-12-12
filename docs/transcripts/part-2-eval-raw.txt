@@ -1,0 +1,52 @@
+merchant names as read, not canonical
+
+
+questions, run 1
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+MISS How much have I spent at Bluecart?
+     spec {"metric":"total_spent","merchants":["Bluecart"]}
+     got [{'grp': 'all', 'currency': 'NGN', 'value': 114300.0}]
+     want {('all', 'NGN'): 141700}
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+9/10 questions answered correctly
+
+questions, run 2
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+MISS How much have I spent at Bluecart?
+     spec {"metric":"total_spent","merchants":["Bluecart"]}
+     got [{'grp': 'all', 'currency': 'NGN', 'value': 114300.0}]
+     want {('all', 'NGN'): 141700}
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+9/10 questions answered correctly
+
+questions, run 3
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+MISS How much have I spent at Bluecart?
+     spec {"metric":"total_spent","merchants":["Bluecart"]}
+     got [{'grp': 'all', 'currency': 'NGN', 'value': 114300.0}]
+     want {('all', 'NGN'): 141700}
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+9/10 questions answered correctly
+
+27/30 across 3 run(s)

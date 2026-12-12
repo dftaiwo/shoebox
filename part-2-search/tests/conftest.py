@@ -57,8 +57,9 @@ async def fake_embed(texts: list[str]) -> list[array.array]:
 
 
 @pytest.fixture(autouse=True)
-def no_embedding_calls(monkeypatch):
-    monkeypatch.setattr(search, "embed", fake_embed)
+def no_embedding_calls(request, monkeypatch):
+    if "live" not in request.keywords:
+        monkeypatch.setattr(search, "embed", fake_embed)
 
 
 @pytest.fixture

@@ -1,0 +1,45 @@
+== run 1
+stored as: Lagoon Laundry | other | NGN 8,500 | status stored
+summary: Laundry services and delivery
+
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
+== run 2
+stored as: Lagoon Laundry | other | NGN 8,500 | status stored
+summary: Laundry wash and fold, ironing, and pickup and delivery
+
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
+== run 3
+stored as: Lagoon Laundry | other | NGN 8,500 | status stored
+summary: Laundry wash and fold, ironing, and pickup and delivery
+
+ok   How much did I spend on transport in October?
+ok   How many times did I buy from Brew & Co.?
+ok   What did the London trip from 12 to 17 October cost?
+ok   How much have I spent at Bluecart?
+ok   How much did I spend in September?
+ok   What is my average grocery receipt?
+ok   How much did Streamly cost me this quarter?
+ok   Dining spend by month
+ok   Spending by category in November
+ok   How much have I spent on fuel since September?
+10/10 questions answered correctly
