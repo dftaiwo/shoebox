@@ -1,0 +1,38 @@
+From: Fibrelink Billing <billing@fibrelink.example>
+To: Femi <femi@example.com>
+Subject: Receipt for invoice FL-980735
+Date: Wed, 04 Nov 2026 06:00:00 +0100
+X-Forwarded-To: receipts@shoebox.example
+X-Forwarded-For: femi@example.com receipts@shoebox.example
+Message-ID: <r38.558016658@mail.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8254924015718781507=="
+
+--===============8254924015718781507==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Payment received, thank you
+Invoice FL-980735 · Paid Wednesday, 4 November 2026
+Home Fibre 100 Mbps, November 2026  ₦38,000  
+VAT 7.5%  ₦2,850  
+Total paid  ₦40,850  
+Auto-pay, Visa ending 2260. Account 77-4410-002.
+
+--===============8254924015718781507==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><h2>Payment received, thank you</h2><p>Invoice FL-980735 =C2=B7 P=
+aid Wednesday, 4 November 2026</p><table style=3D'width:100%;border-collapse:=
+collapse;font:14px Arial,sans-serif'><tr><td style=3D'padding:6px 0'>Home Fib=
+re 100 Mbps, November 2026</td><td style=3D'padding:6px 0;text-align:right'>=
+=E2=82=A638,000</td></tr><tr><td style=3D'padding:6px 0'>VAT 7.5%</td><td sty=
+le=3D'padding:6px 0;text-align:right'>=E2=82=A62,850</td></tr><tr><td style=
+=3D'padding:6px 0'>Total paid</td><td style=3D'padding:6px 0;text-align:right=
+'>=E2=82=A640,850</td></tr></table><p>Auto-pay, Visa ending 2260. Account 77-=
+4410-002.</p></body></html>
+
+--===============8254924015718781507==--

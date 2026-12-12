@@ -1,0 +1,49 @@
+r33 stored             gemini-3.5-flash-lite   1.1s  
+r20 stored             gemini-3.5-flash-lite   1.5s  
+r36 stored             gemini-3.5-flash-lite   0.8s  
+r01 stored             gemini-3.5-flash-lite   1.6s  
+r30 stored             gemini-3.8-flash        5.2s  items add up to 48400.0, subtotal says 45900.0; subtotal + tax + tip = 45900.0, total says 48400.0
+r05 stored             gemini-3.5-flash-lite   1.1s  
+r11 stored             gemini-3.5-flash-lite   1.0s  
+r39 stored             gemini-3.5-flash-lite   0.9s  
+r24 stored             gemini-3.5-flash-lite   1.3s  
+r09 stored             gemini-3.5-flash-lite   1.5s  
+r14 stored             gemini-3.5-flash-lite   1.2s  
+r02 stored             gemini-3.5-flash-lite   1.7s  
+r42 stored             gemini-3.8-flash        8.3s  subtotal + tax + tip = 2010200.0, total says 1597600.0
+r21 stored             gemini-3.5-flash-lite   1.1s  
+r34 stored             gemini-3.5-flash-lite   0.8s  
+r06 stored             gemini-3.5-flash-lite   1.0s  
+r29 possible duplicate gemini-3.5-flash-lite   1.1s  
+r03 stored             gemini-3.5-flash-lite   1.2s  
+r37 stored             gemini-3.5-flash-lite   0.9s  
+r16 stored             gemini-3.5-flash-lite   1.4s  
+r12 stored             gemini-3.5-flash-lite   1.4s  
+r41 stored             gemini-3.5-flash-lite   0.9s  
+r27 stored             gemini-3.5-flash-lite   1.2s  
+r17 stored             gemini-3.5-flash-lite   1.1s  
+r19 stored             gemini-3.5-flash-lite   1.3s  
+r18 stored             gemini-3.5-flash-lite   1.2s  
+r28 stored             gemini-3.5-flash-lite   1.0s  
+r43 stored             gemini-3.5-flash-lite   0.9s  
+r22 stored             gemini-3.5-flash-lite   1.1s  
+r31 stored             gemini-3.5-flash-lite   0.9s  
+r44 possible duplicate gemini-3.5-flash-lite   0.9s  
+r25 stored             gemini-3.5-flash-lite   1.1s  
+r35 stored             gemini-3.5-flash-lite   0.8s  
+r15 stored             gemini-3.5-flash-lite   1.2s  
+r07 stored             gemini-3.5-flash-lite   1.1s  
+r38 stored             gemini-3.5-flash-lite   0.9s  
+r40 stored             gemini-3.5-flash-lite   0.9s  
+r04 stored             gemini-3.5-flash-lite   1.3s  
+r13 stored             gemini-3.5-flash-lite   1.0s  
+r08 stored             gemini-3.5-flash-lite   1.2s  
+r23 stored             gemini-3.5-flash-lite   1.1s  
+r10 stored             gemini-3.5-flash-lite   1.3s  
+r26 stored             gemini-3.5-flash-lite   1.1s  
+r45 not a receipt      gemini-3.5-flash-lite   0.8s  
+r32 stored             gemini-3.8-flash        4.0s  items add up to 65900.0, subtotal says 63400.0; subtotal + tax + tip = 63400.0, total says 65900.0
+
+45 stored in 68s; escalated to the strong model: r30, r42, r32; needs review: none
+r39 category: want office got utilities
+r33 category: want entertainment got utilities

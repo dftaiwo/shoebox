@@ -1,0 +1,39 @@
+From: Northpeak Software <receipts@northpeak.example>
+To: Femi <femi@example.com>
+Subject: Your receipt from Northpeak Software #9074-8261
+Date: Fri, 06 Nov 2026 15:00:00 +0100
+X-Forwarded-To: receipts@shoebox.example
+X-Forwarded-For: femi@example.com receipts@shoebox.example
+Message-ID: <r40.345565405@mail.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6747139711731171455=="
+
+--===============6747139711731171455==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Receipt from Northpeak Software, Inc.
+Date paid  11/06/2026  
+Northpeak Notes Pro, monthly  $12.00  
+Sales tax  $0.00  
+Total  $12.00 USD  
+Amex ending 1009. Questions? billing@northpeak.example · Portland, OR 97209
+
+--===============6747139711731171455==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><h2>Receipt from Northpeak Software, Inc.</h2><table style=3D'wid=
+th:100%;border-collapse:collapse;font:14px Arial,sans-serif'><tr><td style=3D=
+'padding:6px 0'>Date paid</td><td style=3D'padding:6px 0;text-align:right'>11=
+/06/2026</td></tr><tr><td style=3D'padding:6px 0'>Northpeak Notes Pro, monthl=
+y</td><td style=3D'padding:6px 0;text-align:right'>$12.00</td></tr><tr><td st=
+yle=3D'padding:6px 0'>Sales tax</td><td style=3D'padding:6px 0;text-align:rig=
+ht'>$0.00</td></tr><tr><td style=3D'padding:6px 0'>Total</td><td style=3D'pad=
+ding:6px 0;text-align:right'>$12.00 USD</td></tr></table><p>Amex ending 1009.=
+ Questions? billing@northpeak.example =C2=B7 Portland, OR 97209</p></body></h=
+tml>
+
+--===============6747139711731171455==--

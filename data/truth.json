@@ -1,0 +1,1872 @@
+[
+ {
+  "id": "r01",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Kola Fresh Market",
+  "location": "14 Admiralty Way, Lekki Phase 1, Lagos",
+  "date": "2026-09-05",
+  "time": "11:42",
+  "currency": "NGN",
+  "category": "groceries",
+  "items": [
+   {
+    "description": "Indomie Chicken x40",
+    "quantity": 1,
+    "amount": 11200
+   },
+   {
+    "description": "Bottled Water x12",
+    "quantity": 1,
+    "amount": 3600
+   },
+   {
+    "description": "Tomatoes (basket, small)",
+    "quantity": 1,
+    "amount": 6000
+   },
+   {
+    "description": "Eggs, crate of 30",
+    "quantity": 2,
+    "amount": 10400
+   },
+   {
+    "description": "Kings Groundnut Oil 2L",
+    "quantity": 2,
+    "amount": 15800
+   },
+   {
+    "description": "Agege Bread",
+    "quantity": 1,
+    "amount": 1800
+   }
+  ],
+  "payment": "cash",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r01.jpg"
+  },
+  "subtotal": 48800,
+  "tax": 0,
+  "tip": 0,
+  "total": 48800
+ },
+ {
+  "id": "r02",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Kola Fresh Market",
+  "location": "14 Admiralty Way, Lekki Phase 1, Lagos",
+  "date": "2026-09-26",
+  "time": "17:08",
+  "currency": "NGN",
+  "category": "groceries",
+  "items": [
+   {
+    "description": "Plantain (bunch)",
+    "quantity": 2,
+    "amount": 7000
+   },
+   {
+    "description": "Indomie Chicken x40",
+    "quantity": 2,
+    "amount": 22400
+   },
+   {
+    "description": "Onions 1kg",
+    "quantity": 2,
+    "amount": 3200
+   },
+   {
+    "description": "Tomatoes (basket, small)",
+    "quantity": 2,
+    "amount": 12000
+   },
+   {
+    "description": "Bottled Water x12",
+    "quantity": 1,
+    "amount": 3600
+   },
+   {
+    "description": "Titus Sardines",
+    "quantity": 1,
+    "amount": 1250
+   },
+   {
+    "description": "Peak Milk tin 380g",
+    "quantity": 1,
+    "amount": 1850
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r02.jpg"
+  },
+  "subtotal": 51300,
+  "tax": 0,
+  "tip": 0,
+  "total": 51300
+ },
+ {
+  "id": "r03",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Kola Fresh Market",
+  "location": "14 Admiralty Way, Lekki Phase 1, Lagos",
+  "date": "2026-10-03",
+  "time": "10:31",
+  "currency": "NGN",
+  "category": "groceries",
+  "items": [
+   {
+    "description": "Agege Bread",
+    "quantity": 1,
+    "amount": 1800
+   },
+   {
+    "description": "Plantain (bunch)",
+    "quantity": 1,
+    "amount": 3500
+   },
+   {
+    "description": "Eggs, crate of 30",
+    "quantity": 1,
+    "amount": 5200
+   },
+   {
+    "description": "Onions 1kg",
+    "quantity": 1,
+    "amount": 1600
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r03.jpg"
+  },
+  "subtotal": 12100,
+  "tax": 0,
+  "tip": 0,
+  "total": 12100
+ },
+ {
+  "id": "r04",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Kola Fresh Market",
+  "location": "14 Admiralty Way, Lekki Phase 1, Lagos",
+  "date": "2026-11-07",
+  "time": "12:15",
+  "currency": "NGN",
+  "category": "groceries",
+  "items": [
+   {
+    "description": "Indomie Chicken x40",
+    "quantity": 2,
+    "amount": 22400
+   },
+   {
+    "description": "Tomatoes (basket, small)",
+    "quantity": 2,
+    "amount": 12000
+   },
+   {
+    "description": "Eggs, crate of 30",
+    "quantity": 1,
+    "amount": 5200
+   },
+   {
+    "description": "Plantain (bunch)",
+    "quantity": 2,
+    "amount": 7000
+   }
+  ],
+  "payment": "transfer",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r04.jpg"
+  },
+  "subtotal": 46600,
+  "tax": 0,
+  "tip": 0,
+  "total": 46600
+ },
+ {
+  "id": "r05",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Brew & Co. Coffee",
+  "location": "22 Adeola Odeku St, Victoria Island, Lagos",
+  "date": "2026-09-09",
+  "time": "08:47",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Iced Latte",
+    "quantity": 2,
+    "amount": 9600
+   },
+   {
+    "description": "Cappuccino",
+    "quantity": 2,
+    "amount": 8400
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r05.jpg"
+  },
+  "subtotal": 18000,
+  "tax": 1350,
+  "tip": 0,
+  "total": 19350
+ },
+ {
+  "id": "r06",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Brew & Co. Coffee",
+  "location": "22 Adeola Odeku St, Victoria Island, Lagos",
+  "date": "2026-10-02",
+  "time": "09:12",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Butter Croissant",
+    "quantity": 2,
+    "amount": 7600
+   },
+   {
+    "description": "Cappuccino",
+    "quantity": 1,
+    "amount": 4200
+   },
+   {
+    "description": "Banana Bread",
+    "quantity": 1,
+    "amount": 3000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r06.jpg"
+  },
+  "subtotal": 14800,
+  "tax": 1110,
+  "tip": 0,
+  "total": 15910
+ },
+ {
+  "id": "r07",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Brew & Co. Coffee",
+  "location": "22 Adeola Odeku St, Victoria Island, Lagos",
+  "date": "2026-11-04",
+  "time": "08:55",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Iced Latte",
+    "quantity": 2,
+    "amount": 9600
+   },
+   {
+    "description": "Chicken Wrap",
+    "quantity": 2,
+    "amount": 15000
+   },
+   {
+    "description": "Banana Bread",
+    "quantity": 2,
+    "amount": 6000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r07.jpg"
+  },
+  "subtotal": 30600,
+  "tax": 2295,
+  "tip": 0,
+  "total": 32895
+ },
+ {
+  "id": "r08",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Brew & Co. Coffee",
+  "location": "22 Adeola Odeku St, Victoria Island, Lagos",
+  "date": "2026-11-11",
+  "time": "16:20",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Cappuccino",
+    "quantity": 1,
+    "amount": 4200
+   },
+   {
+    "description": "Butter Croissant",
+    "quantity": 2,
+    "amount": 7600
+   },
+   {
+    "description": "Chicken Wrap",
+    "quantity": 1,
+    "amount": 7500
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r08.jpg"
+  },
+  "subtotal": 19300,
+  "tax": 1448,
+  "tip": 0,
+  "total": 20748
+ },
+ {
+  "id": "r09",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Mama Tee's Kitchen",
+  "location": "3 Herbert Macaulay Way, Yaba, Lagos",
+  "date": "2026-09-18",
+  "time": "13:40",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Chapman",
+    "quantity": 2,
+    "amount": 7000
+   },
+   {
+    "description": "Water 75cl",
+    "quantity": 2,
+    "amount": 1000
+   },
+   {
+    "description": "Fried Plantain",
+    "quantity": 2,
+    "amount": 4000
+   },
+   {
+    "description": "Pounded Yam & Egusi",
+    "quantity": 2,
+    "amount": 14000
+   },
+   {
+    "description": "Peppered Snail",
+    "quantity": 1,
+    "amount": 9500
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ],
+   [
+    "Consumption Tax 5%",
+    0.05
+   ]
+  ],
+  "tax_included": false,
+  "service": [
+   "Service Charge 10%",
+   0.1
+  ],
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r09.jpg"
+  },
+  "subtotal": 35500,
+  "tax": 4437,
+  "tip": 3550,
+  "total": 43487
+ },
+ {
+  "id": "r10",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Mama Tee's Kitchen",
+  "location": "3 Herbert Macaulay Way, Yaba, Lagos",
+  "date": "2026-11-20",
+  "time": "20:05",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Jollof Rice & Chicken",
+    "quantity": 1,
+    "amount": 6500
+   },
+   {
+    "description": "Chapman",
+    "quantity": 1,
+    "amount": 3500
+   },
+   {
+    "description": "Fried Plantain",
+    "quantity": 1,
+    "amount": 2000
+   },
+   {
+    "description": "Pounded Yam & Egusi",
+    "quantity": 2,
+    "amount": 14000
+   },
+   {
+    "description": "Zobo (bottle)",
+    "quantity": 2,
+    "amount": 3000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ],
+   [
+    "Consumption Tax 5%",
+    0.05
+   ]
+  ],
+  "tax_included": false,
+  "service": [
+   "Service Charge 10%",
+   0.1
+  ],
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r10.jpg"
+  },
+  "subtotal": 29000,
+  "tax": 3625,
+  "tip": 2900,
+  "total": 35525
+ },
+ {
+  "id": "r11",
+  "kind": "fuel",
+  "source": "photo",
+  "merchant": "Ovia Fuel",
+  "location": "Lekki-Epe Expressway, Ikota, Lagos",
+  "date": "2026-09-12",
+  "time": "07:58",
+  "currency": "NGN",
+  "category": "fuel",
+  "items": [
+   {
+    "description": "PMS (petrol), litres",
+    "quantity": 32.5,
+    "amount": 34125.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "pump": 4,
+   "file": "r11.jpg"
+  },
+  "subtotal": 34125,
+  "tax": 0,
+  "tip": 0,
+  "total": 34125
+ },
+ {
+  "id": "r12",
+  "kind": "fuel",
+  "source": "photo",
+  "merchant": "Ovia Fuel",
+  "location": "Lekki-Epe Expressway, Ikota, Lagos",
+  "date": "2026-10-08",
+  "time": "18:22",
+  "currency": "NGN",
+  "category": "fuel",
+  "items": [
+   {
+    "description": "PMS (petrol), litres",
+    "quantity": 28.0,
+    "amount": 29400.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "pump": 5,
+   "file": "r12.jpg"
+  },
+  "subtotal": 29400,
+  "tax": 0,
+  "tip": 0,
+  "total": 29400
+ },
+ {
+  "id": "r13",
+  "kind": "fuel",
+  "source": "photo",
+  "merchant": "Ovia Fuel",
+  "location": "Lekki-Epe Expressway, Ikota, Lagos",
+  "date": "2026-11-09",
+  "time": "08:10",
+  "currency": "NGN",
+  "category": "fuel",
+  "items": [
+   {
+    "description": "PMS (petrol), litres",
+    "quantity": 35.4,
+    "amount": 37170.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "pump": 5,
+   "file": "r13.jpg"
+  },
+  "subtotal": 37170,
+  "tax": 0,
+  "tip": 0,
+  "total": 37170
+ },
+ {
+  "id": "r14",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Ivy Lane Pharmacy",
+  "location": "7 Awolowo Road, Ikoyi, Lagos",
+  "date": "2026-09-22",
+  "time": "19:30",
+  "currency": "NGN",
+  "category": "health",
+  "items": [
+   {
+    "description": "Loratadine 10mg x10",
+    "quantity": 2,
+    "amount": 4800
+   },
+   {
+    "description": "Paracetamol 500mg x24",
+    "quantity": 2,
+    "amount": 2400
+   },
+   {
+    "description": "Oral Rehydration Salts x5",
+    "quantity": 1,
+    "amount": 1500
+   },
+   {
+    "description": "Hand Sanitiser 500ml",
+    "quantity": 2,
+    "amount": 7000
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r14.jpg"
+  },
+  "subtotal": 15700,
+  "tax": 0,
+  "tip": 0,
+  "total": 15700
+ },
+ {
+  "id": "r15",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Ivy Lane Pharmacy",
+  "location": "7 Awolowo Road, Ikoyi, Lagos",
+  "date": "2026-11-02",
+  "time": "12:44",
+  "currency": "NGN",
+  "category": "health",
+  "items": [
+   {
+    "description": "Oral Rehydration Salts x5",
+    "quantity": 2,
+    "amount": 3000
+   },
+   {
+    "description": "Hand Sanitiser 500ml",
+    "quantity": 1,
+    "amount": 3500
+   },
+   {
+    "description": "Loratadine 10mg x10",
+    "quantity": 1,
+    "amount": 2400
+   },
+   {
+    "description": "Paracetamol 500mg x24",
+    "quantity": 1,
+    "amount": 1200
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r15.jpg"
+  },
+  "subtotal": 10100,
+  "tax": 0,
+  "tip": 0,
+  "total": 10100
+ },
+ {
+  "id": "r16",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Inkwell Office Supplies",
+  "location": "41 Allen Avenue, Ikeja, Lagos",
+  "date": "2026-10-06",
+  "time": "14:02",
+  "currency": "NGN",
+  "category": "office",
+  "items": [
+   {
+    "description": "Whiteboard markers x4",
+    "quantity": 2,
+    "amount": 6400
+   },
+   {
+    "description": "Ballpoint pens x12",
+    "quantity": 2,
+    "amount": 4800
+   },
+   {
+    "description": "A4 Paper, ream",
+    "quantity": 1,
+    "amount": 7500
+   },
+   {
+    "description": "Stapler",
+    "quantity": 2,
+    "amount": 9600
+   }
+  ],
+  "payment": "transfer",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r16.jpg"
+  },
+  "subtotal": 28300,
+  "tax": 2122,
+  "tip": 0,
+  "total": 30422
+ },
+ {
+  "id": "r17",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Thameside Café",
+  "location": "58 Bankside, London SE1",
+  "date": "2026-10-13",
+  "time": "09:05",
+  "currency": "GBP",
+  "category": "dining",
+  "items": [
+   {
+    "description": "Fresh Orange Juice",
+    "quantity": 2,
+    "amount": 8.4
+   },
+   {
+    "description": "Flat White",
+    "quantity": 2,
+    "amount": 7.2
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 20%",
+    0.2
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r17.jpg"
+  },
+  "subtotal": 15.6,
+  "tax": 2.6,
+  "tip": 0,
+  "total": 15.6
+ },
+ {
+  "id": "r18",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Thameside Café",
+  "location": "58 Bankside, London SE1",
+  "date": "2026-10-16",
+  "time": "12:48",
+  "currency": "GBP",
+  "category": "dining",
+  "items": [
+   {
+    "description": "English Breakfast",
+    "quantity": 2,
+    "amount": 29.0
+   },
+   {
+    "description": "Almond Croissant",
+    "quantity": 1,
+    "amount": 3.95
+   },
+   {
+    "description": "Avocado Toast",
+    "quantity": 2,
+    "amount": 22.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 20%",
+    0.2
+   ]
+  ],
+  "tax_included": true,
+  "service": [
+   "Optional service 12.5%",
+   0.125
+  ],
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r18.jpg"
+  },
+  "subtotal": 54.95,
+  "tax": 9.16,
+  "tip": 6.87,
+  "total": 61.82
+ },
+ {
+  "id": "r19",
+  "kind": "thermal",
+  "source": "photo",
+  "merchant": "Larder & Loaf",
+  "location": "112 Borough High St, London SE1",
+  "date": "2026-10-14",
+  "time": "19:21",
+  "currency": "GBP",
+  "category": "groceries",
+  "items": [
+   {
+    "description": "Cheddar 200g",
+    "quantity": 2,
+    "amount": 7.6
+   },
+   {
+    "description": "Bananas x5",
+    "quantity": 2,
+    "amount": 2.4
+   },
+   {
+    "description": "Greek Yoghurt 500g",
+    "quantity": 2,
+    "amount": 5.3
+   },
+   {
+    "description": "Semi-skimmed Milk 2L",
+    "quantity": 2,
+    "amount": 3.7
+   },
+   {
+    "description": "Sourdough Loaf",
+    "quantity": 2,
+    "amount": 9.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r19.jpg"
+  },
+  "subtotal": 28.0,
+  "tax": 0,
+  "tip": 0,
+  "total": 28.0
+ },
+ {
+  "id": "r20",
+  "kind": "ride",
+  "source": "screenshot",
+  "merchant": "Zuma Ride",
+  "location": "Lagos",
+  "date": "2026-09-03",
+  "time": "07:41",
+  "currency": "NGN",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Trip fare",
+    "quantity": 1,
+    "amount": 4850
+   },
+   {
+    "description": "Booking fee",
+    "quantity": 1,
+    "amount": 350
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Lekki Phase 1",
+   "to": "Victoria Island",
+   "file": "r20.png"
+  },
+  "subtotal": 5200,
+  "tax": 0,
+  "tip": 0,
+  "total": 5200
+ },
+ {
+  "id": "r21",
+  "kind": "ride",
+  "source": "screenshot",
+  "merchant": "Zuma Ride",
+  "location": "Lagos",
+  "date": "2026-09-30",
+  "time": "22:16",
+  "currency": "NGN",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Trip fare",
+    "quantity": 1,
+    "amount": 11200
+   },
+   {
+    "description": "Booking fee",
+    "quantity": 1,
+    "amount": 350
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Ikeja GRA",
+   "to": "Lekki Phase 1",
+   "file": "r21.png"
+  },
+  "subtotal": 11550,
+  "tax": 0,
+  "tip": 0,
+  "total": 11550
+ },
+ {
+  "id": "r22",
+  "kind": "ride",
+  "source": "screenshot",
+  "merchant": "Zuma Ride",
+  "location": "Lagos",
+  "date": "2026-10-21",
+  "time": "08:05",
+  "currency": "NGN",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Trip fare",
+    "quantity": 1,
+    "amount": 14300
+   },
+   {
+    "description": "Booking fee",
+    "quantity": 1,
+    "amount": 350
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Lekki Phase 1",
+   "to": "Murtala Muhammed Airport",
+   "file": "r22.png"
+  },
+  "subtotal": 14650,
+  "tax": 0,
+  "tip": 0,
+  "total": 14650
+ },
+ {
+  "id": "r23",
+  "kind": "ride",
+  "source": "screenshot",
+  "merchant": "Zuma Ride",
+  "location": "Lagos",
+  "date": "2026-11-14",
+  "time": "19:52",
+  "currency": "NGN",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Trip fare",
+    "quantity": 1,
+    "amount": 6700
+   },
+   {
+    "description": "Booking fee",
+    "quantity": 1,
+    "amount": 350
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Victoria Island",
+   "to": "Yaba",
+   "file": "r23.png"
+  },
+  "subtotal": 7050,
+  "tax": 0,
+  "tip": 0,
+  "total": 7050
+ },
+ {
+  "id": "r24",
+  "kind": "token",
+  "source": "screenshot",
+  "merchant": "Lumen Power",
+  "location": "Lagos",
+  "date": "2026-09-15",
+  "time": "21:03",
+  "currency": "NGN",
+  "category": "utilities",
+  "items": [
+   {
+    "description": "Prepaid electricity token",
+    "quantity": 1,
+    "amount": 20000
+   }
+  ],
+  "payment": "transfer",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "meter": "0427 1180 3365",
+   "token": "81386579720288477840",
+   "file": "r24.png"
+  },
+  "subtotal": 20000,
+  "tax": 1395,
+  "tip": 0,
+  "total": 20000
+ },
+ {
+  "id": "r25",
+  "kind": "token",
+  "source": "screenshot",
+  "merchant": "Lumen Power",
+  "location": "Lagos",
+  "date": "2026-10-28",
+  "time": "07:30",
+  "currency": "NGN",
+  "category": "utilities",
+  "items": [
+   {
+    "description": "Prepaid electricity token",
+    "quantity": 1,
+    "amount": 25000
+   }
+  ],
+  "payment": "transfer",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "meter": "0427 1180 3365",
+   "token": "36958465940031434093",
+   "file": "r25.png"
+  },
+  "subtotal": 25000,
+  "tax": 1744,
+  "tip": 0,
+  "total": 25000
+ },
+ {
+  "id": "r26",
+  "kind": "cinema",
+  "source": "screenshot",
+  "merchant": "Marina Screens",
+  "location": "Marina, Lagos Island",
+  "date": "2026-11-21",
+  "time": "18:45",
+  "currency": "NGN",
+  "category": "entertainment",
+  "items": [
+   {
+    "description": "Standard ticket",
+    "quantity": 2,
+    "amount": 11000
+   },
+   {
+    "description": "Popcorn & drink combo",
+    "quantity": 1,
+    "amount": 6000
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "file": "r26.png"
+  },
+  "subtotal": 17000,
+  "tax": 0,
+  "tip": 0,
+  "total": 17000
+ },
+ {
+  "id": "r27",
+  "kind": "cab_uk",
+  "source": "screenshot",
+  "merchant": "Capital Cabs",
+  "location": "London",
+  "date": "2026-10-12",
+  "time": "15:20",
+  "currency": "GBP",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Fare",
+    "quantity": 1,
+    "amount": 68.4
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Heathrow T2",
+   "to": "Bankside, SE1",
+   "file": "r27.png"
+  },
+  "subtotal": 68.4,
+  "tax": 0,
+  "tip": 0,
+  "total": 68.4
+ },
+ {
+  "id": "r28",
+  "kind": "cab_uk",
+  "source": "screenshot",
+  "merchant": "Capital Cabs",
+  "location": "London",
+  "date": "2026-10-17",
+  "time": "05:55",
+  "currency": "GBP",
+  "category": "transport",
+  "items": [
+   {
+    "description": "Fare",
+    "quantity": 1,
+    "amount": 72.1
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "from": "Bankside, SE1",
+   "to": "Heathrow T2",
+   "file": "r28.png"
+  },
+  "subtotal": 72.1,
+  "tax": 0,
+  "tip": 0,
+  "total": 72.1
+ },
+ {
+  "id": "r29",
+  "kind": "bank_alert",
+  "source": "screenshot",
+  "merchant": "Brew & Co. Coffee",
+  "location": "Victoria Island, Lagos",
+  "date": "2026-10-02",
+  "time": "09:12",
+  "currency": "NGN",
+  "category": "dining",
+  "items": [
+   {
+    "description": "POS purchase",
+    "quantity": 1,
+    "amount": 15910
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": "r06",
+  "extra": {
+   "narration": "POS PURCHASE BREW AND CO VI LAGOS NG",
+   "file": "r29.png"
+  },
+  "subtotal": 15910,
+  "tax": 0,
+  "tip": 0,
+  "total": 15910
+ },
+ {
+  "id": "r30",
+  "kind": "bluecart",
+  "source": "email",
+  "merchant": "Bluecart",
+  "location": "bluecart.example",
+  "date": "2026-09-08",
+  "time": "14:20",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [
+   {
+    "description": "Kettle, 1.7L",
+    "quantity": 1,
+    "amount": 24900
+   },
+   {
+    "description": "Desk lamp, LED",
+    "quantity": 1,
+    "amount": 21000
+   },
+   {
+    "description": "Delivery",
+    "quantity": 1,
+    "amount": 2500
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "order": "BC-7755878",
+   "forward_days": 10,
+   "file": "r30.eml"
+  },
+  "subtotal": 48400,
+  "tax": 0,
+  "tip": 0,
+  "total": 48400
+ },
+ {
+  "id": "r31",
+  "kind": "bluecart",
+  "source": "email",
+  "merchant": "Bluecart",
+  "location": "bluecart.example",
+  "date": "2026-10-24",
+  "time": "21:47",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [
+   {
+    "description": "Kettle, 1.7L",
+    "quantity": 1,
+    "amount": 24900
+   },
+   {
+    "description": "Delivery",
+    "quantity": 1,
+    "amount": 2500
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "order": "BC-3067328",
+   "forward_days": 2,
+   "file": "r31.eml"
+  },
+  "subtotal": 27400,
+  "tax": 0,
+  "tip": 0,
+  "total": 27400
+ },
+ {
+  "id": "r32",
+  "kind": "bluecart",
+  "source": "email",
+  "merchant": "Bluecart",
+  "location": "bluecart.example",
+  "date": "2026-11-27",
+  "time": "10:03",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [
+   {
+    "description": "Kettle, 1.7L",
+    "quantity": 1,
+    "amount": 24900
+   },
+   {
+    "description": "HDMI cable 2m",
+    "quantity": 1,
+    "amount": 6500
+   },
+   {
+    "description": "Laptop stand, aluminium",
+    "quantity": 1,
+    "amount": 32000
+   },
+   {
+    "description": "Delivery",
+    "quantity": 1,
+    "amount": 2500
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "order": "BC-8748428",
+   "forward_days": 3,
+   "file": "r32.eml"
+  },
+  "subtotal": 65900,
+  "tax": 0,
+  "tip": 0,
+  "total": 65900
+ },
+ {
+  "id": "r33",
+  "kind": "streamly",
+  "source": "email",
+  "merchant": "Streamly",
+  "location": "streamly.example",
+  "date": "2026-09-01",
+  "time": "00:12",
+  "currency": "NGN",
+  "category": "entertainment",
+  "items": [
+   {
+    "description": "Streamly Premium, monthly",
+    "quantity": 1,
+    "amount": 7500
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "file": "r33.eml"
+  },
+  "subtotal": 7500,
+  "tax": 523,
+  "tip": 0,
+  "total": 7500
+ },
+ {
+  "id": "r34",
+  "kind": "streamly",
+  "source": "email",
+  "merchant": "Streamly",
+  "location": "streamly.example",
+  "date": "2026-10-01",
+  "time": "00:12",
+  "currency": "NGN",
+  "category": "entertainment",
+  "items": [
+   {
+    "description": "Streamly Premium, monthly",
+    "quantity": 1,
+    "amount": 7500
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "file": "r34.eml"
+  },
+  "subtotal": 7500,
+  "tax": 523,
+  "tip": 0,
+  "total": 7500
+ },
+ {
+  "id": "r35",
+  "kind": "streamly",
+  "source": "email",
+  "merchant": "Streamly",
+  "location": "streamly.example",
+  "date": "2026-11-01",
+  "time": "00:12",
+  "currency": "NGN",
+  "category": "entertainment",
+  "items": [
+   {
+    "description": "Streamly Premium, monthly",
+    "quantity": 1,
+    "amount": 7500
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "file": "r35.eml"
+  },
+  "subtotal": 7500,
+  "tax": 523,
+  "tip": 0,
+  "total": 7500
+ },
+ {
+  "id": "r36",
+  "kind": "fibrelink",
+  "source": "email",
+  "merchant": "Fibrelink",
+  "location": "fibrelink.example",
+  "date": "2026-09-04",
+  "time": "06:00",
+  "currency": "NGN",
+  "category": "utilities",
+  "items": [
+   {
+    "description": "Home Fibre 100 Mbps, September 2026",
+    "quantity": 1,
+    "amount": 38000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "invoice": "FL-157868",
+   "file": "r36.eml"
+  },
+  "subtotal": 38000,
+  "tax": 2850,
+  "tip": 0,
+  "total": 40850
+ },
+ {
+  "id": "r37",
+  "kind": "fibrelink",
+  "source": "email",
+  "merchant": "Fibrelink",
+  "location": "fibrelink.example",
+  "date": "2026-10-04",
+  "time": "06:00",
+  "currency": "NGN",
+  "category": "utilities",
+  "items": [
+   {
+    "description": "Home Fibre 100 Mbps, October 2026",
+    "quantity": 1,
+    "amount": 38000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "invoice": "FL-786012",
+   "file": "r37.eml"
+  },
+  "subtotal": 38000,
+  "tax": 2850,
+  "tip": 0,
+  "total": 40850
+ },
+ {
+  "id": "r38",
+  "kind": "fibrelink",
+  "source": "email",
+  "merchant": "Fibrelink",
+  "location": "fibrelink.example",
+  "date": "2026-11-04",
+  "time": "06:00",
+  "currency": "NGN",
+  "category": "utilities",
+  "items": [
+   {
+    "description": "Home Fibre 100 Mbps, November 2026",
+    "quantity": 1,
+    "amount": 38000
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 7.5%",
+    0.075
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "auto_forward": true,
+   "invoice": "FL-980735",
+   "file": "r38.eml"
+  },
+  "subtotal": 38000,
+  "tax": 2850,
+  "tip": 0,
+  "total": 40850
+ },
+ {
+  "id": "r39",
+  "kind": "northpeak",
+  "source": "email",
+  "merchant": "Northpeak Software",
+  "location": "Portland, OR, USA",
+  "date": "2026-09-12",
+  "time": "15:00",
+  "currency": "USD",
+  "category": "office",
+  "items": [
+   {
+    "description": "Northpeak Notes Pro, monthly",
+    "quantity": 1,
+    "amount": 12.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "Sales tax",
+    0.0
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "us_date": "09/12/2026",
+   "auto_forward": true,
+   "file": "r39.eml"
+  },
+  "subtotal": 12.0,
+  "tax": 0.0,
+  "tip": 0,
+  "total": 12.0
+ },
+ {
+  "id": "r40",
+  "kind": "northpeak",
+  "source": "email",
+  "merchant": "Northpeak Software",
+  "location": "Portland, OR, USA",
+  "date": "2026-11-06",
+  "time": "15:00",
+  "currency": "USD",
+  "category": "office",
+  "items": [
+   {
+    "description": "Northpeak Notes Pro, monthly",
+    "quantity": 1,
+    "amount": 12.0
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "Sales tax",
+    0.0
+   ]
+  ],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "us_date": "11/06/2026",
+   "auto_forward": true,
+   "file": "r40.eml"
+  },
+  "subtotal": 12.0,
+  "tax": 0.0,
+  "tip": 0,
+  "total": 12.0
+ },
+ {
+  "id": "r41",
+  "kind": "okra",
+  "source": "email",
+  "merchant": "Okra Books",
+  "location": "Surulere, Lagos",
+  "date": "2026-10-09",
+  "time": "16:33",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [
+   {
+    "description": "Things Fall Apart (paperback)",
+    "quantity": 1,
+    "amount": 8500
+   },
+   {
+    "description": "Americanah (paperback)",
+    "quantity": 1,
+    "amount": 12500
+   }
+  ],
+  "payment": "transfer",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "forward_days": 3,
+   "file": "r41.eml"
+  },
+  "subtotal": 21000,
+  "tax": 0,
+  "tip": 0,
+  "total": 21000
+ },
+ {
+  "id": "r42",
+  "kind": "skyward",
+  "source": "email",
+  "merchant": "Skyward Air",
+  "location": "Lagos",
+  "date": "2026-09-29",
+  "time": "11:18",
+  "currency": "NGN",
+  "category": "travel",
+  "items": [
+   {
+    "description": "Fare LOS-LHR-LOS, economy",
+    "quantity": 1,
+    "amount": 1185000
+   },
+   {
+    "description": "Taxes, fees and charges",
+    "quantity": 1,
+    "amount": 412600
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "pnr": "SKW7QX",
+   "forward_days": 2,
+   "file": "r42.eml"
+  },
+  "subtotal": 1597600,
+  "tax": 0,
+  "tip": 0,
+  "total": 1597600
+ },
+ {
+  "id": "r43",
+  "kind": "hotel",
+  "source": "email",
+  "merchant": "Hollow Oak Hotel",
+  "location": "9 Park Street, London SE1",
+  "date": "2026-10-17",
+  "time": "05:30",
+  "currency": "GBP",
+  "category": "travel",
+  "items": [
+   {
+    "description": "Classic double room, nights",
+    "quantity": 5,
+    "amount": 710.0
+   },
+   {
+    "description": "Breakfast",
+    "quantity": 5,
+    "amount": 82.5
+   }
+  ],
+  "payment": "card",
+  "taxes": [
+   [
+    "VAT 20%",
+    0.2
+   ]
+  ],
+  "tax_included": true,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": null,
+  "extra": {
+   "invoice": "HO-26-10471",
+   "forward_days": 5,
+   "arrive": "12 October 2026",
+   "depart": "17 October 2026",
+   "file": "r43.eml"
+  },
+  "subtotal": 792.5,
+  "tax": 132.08,
+  "tip": 0,
+  "total": 792.5
+ },
+ {
+  "id": "r44",
+  "kind": "bluecart",
+  "source": "email",
+  "merchant": "Bluecart",
+  "location": "bluecart.example",
+  "date": "2026-10-24",
+  "time": "21:47",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [
+   {
+    "description": "Kettle, 1.7L",
+    "quantity": 1,
+    "amount": 24900
+   },
+   {
+    "description": "Delivery",
+    "quantity": 1,
+    "amount": 2500
+   }
+  ],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": true,
+  "duplicate_of": "r31",
+  "extra": {
+   "order": "BC-3067328",
+   "forward_days": 6,
+   "file": "r44.eml"
+  },
+  "subtotal": 27400,
+  "tax": 0,
+  "tip": 0,
+  "total": 27400
+ },
+ {
+  "id": "r45",
+  "kind": "promo",
+  "source": "email",
+  "merchant": "Bluecart",
+  "location": "bluecart.example",
+  "date": "2026-11-25",
+  "time": "09:00",
+  "currency": "NGN",
+  "category": "shopping",
+  "items": [],
+  "payment": "card",
+  "taxes": [],
+  "tax_included": false,
+  "service": null,
+  "is_receipt": false,
+  "duplicate_of": null,
+  "extra": {
+   "forward_days": 1,
+   "file": "r45.eml"
+  },
+  "subtotal": 0,
+  "tax": 0,
+  "tip": 0,
+  "total": 0
+ }
+]

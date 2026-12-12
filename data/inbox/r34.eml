@@ -1,0 +1,38 @@
+From: Streamly <billing@streamly.example>
+To: Femi <femi@example.com>
+Subject: Your Streamly receipt for October 2026
+Date: Thu, 01 Oct 2026 00:12:00 +0100
+X-Forwarded-To: receipts@shoebox.example
+X-Forwarded-For: femi@example.com receipts@shoebox.example
+Message-ID: <r34.774507437@mail.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5251390258282280131=="
+
+--===============5251390258282280131==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Your Streamly receipt
+Plan  Premium (monthly)  
+Billing date  1 October 2026  
+Includes VAT 7.5%  ₦523  
+Amount charged  ₦7,500  
+Charged to Mastercard •••• 9038.
+
+--===============5251390258282280131==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><h2>Your Streamly receipt</h2><table style=3D'width:100%;border-c=
+ollapse:collapse;font:14px Arial,sans-serif'><tr><td style=3D'padding:6px 0'>=
+Plan</td><td style=3D'padding:6px 0;text-align:right'>Premium (monthly)</td><=
+/tr><tr><td style=3D'padding:6px 0'>Billing date</td><td style=3D'padding:6px=
+ 0;text-align:right'>1 October 2026</td></tr><tr><td style=3D'padding:6px 0'>=
+Includes VAT 7.5%</td><td style=3D'padding:6px 0;text-align:right'>=E2=82=A65=
+23</td></tr><tr><td style=3D'padding:6px 0'>Amount charged</td><td style=3D'p=
+adding:6px 0;text-align:right'>=E2=82=A67,500</td></tr></table><p>Charged to =
+Mastercard =E2=80=A2=E2=80=A2=E2=80=A2=E2=80=A2 9038.</p></body></html>
+
+--===============5251390258282280131==--
