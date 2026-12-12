@@ -1,0 +1,8 @@
+model gemini-4-hydrogen, 45 receipts x 3 run(s)
+source      is_receipt   merchant       date   currency      total   category
+photo            57/57      57/57      57/57      57/57      57/57      57/57
+screenshot       30/30      30/30      30/30      30/30      30/30      30/30
+email            48/48      45/45      45/45      45/45      45/45      45/45
+all            135/135    132/132    132/132    132/132    132/132    132/132
+median 5.6s per receipt, median 2633 tokens, $8.41 per 1,000 receipts
+no misses

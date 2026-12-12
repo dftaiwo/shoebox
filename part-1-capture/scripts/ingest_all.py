@@ -30,7 +30,7 @@ async def main(db_path: str) -> None:
         data = path.read_bytes()
         if path.suffix == ".eml":
             parts, kw = (
-                from_email(data).parts,
+                from_email(data).content,
                 dict(
                     source="email",
                     filename=path.name,

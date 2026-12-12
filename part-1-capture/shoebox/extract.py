@@ -1,14 +1,15 @@
-"""One Gemini call turns receipt parts (image, PDF, text) into a Receipt."""
+"""One Gemini call turns receipt content (image, PDF, text) into a Receipt."""
 
+import asyncio
 import os
 import time
 
 from google import genai
-from google.genai import types
+from pydantic import ValidationError
 
 from .schema import Receipt
 
-MODEL = os.environ.get("SHOEBOX_MODEL", "gemini-3.8-flash")
+MODEL = os.environ.get("SHOEBOX_MODEL", "gemini-3.5-flash-lite")
 
 INSTRUCTION = """\
 You read receipts for a personal expense tracker.
@@ -20,6 +21,12 @@ year is the last two digits of the year (20/11/26 is 20 November 2026).
 US merchants print month/day/year.
 """
 
+RECEIPT_FORMAT = {
+    "type": "text",
+    "mime_type": "application/json",
+    "schema": Receipt.model_json_schema(),
+}
+
 _client: genai.Client | None = None
 
 
@@ -30,36 +37,50 @@ def client() -> genai.Client:
     return _client
 
 
+TIMEOUT = float(os.environ.get("SHOEBOX_TIMEOUT", 60))  # seconds
+
+
+async def create(**request):
+    """interactions.create with a deadline and one retry.
+
+    The SDK sets no read timeout by default, so a reply that never comes
+    waits forever. One did, and stalled a batch for two hours.
+    """
+    for attempt in (1, 2):
+        try:
+            async with asyncio.timeout(TIMEOUT):
+                return await client().aio.interactions.create(**request)
+        except TimeoutError:
+            if attempt == 2:
+                raise
+
+
 class ExtractionError(Exception):
     """The model's reply did not validate against Receipt."""
 
 
 async def extract(
-    parts: list[types.Part],
+    content: list[dict],
     model: str = MODEL,
     instruction: str = INSTRUCTION,
-    thinking: str | None = None,
 ) -> tuple[Receipt, dict]:
     started = time.perf_counter()
-    response = await client().aio.models.generate_content(
+    interaction = await create(
         model=model,
-        contents=parts,
-        config=types.GenerateContentConfig(
-            system_instruction=instruction,
-            response_mime_type="application/json",
-            response_schema=Receipt,
-            thinking_config=types.ThinkingConfig(thinking_level=thinking)
-            if thinking
-            else None,
-        ),
+        system_instruction=instruction,
+        input=content,
+        response_format=RECEIPT_FORMAT,
+        store=False,  # stored by default; receipts are personal data
     )
-    # parsed is None, not an exception, when the JSON fails validation.
-    if response.parsed is None:
-        raise ExtractionError(response.text)
-    usage = response.usage_metadata
-    return response.parsed, {
+    try:
+        receipt = Receipt.model_validate_json(interaction.output_text)
+    except ValidationError as e:
+        raise ExtractionError(interaction.output_text) from e
+    usage = interaction.usage
+    return receipt, {
         "model": model,
         "seconds": round(time.perf_counter() - started, 1),
-        "tokens": usage.total_token_count,
-        "thinking_tokens": usage.thoughts_token_count or 0,
+        "tokens": usage.total_tokens,
+        "input_tokens": usage.total_input_tokens,
+        "thinking_tokens": usage.total_thought_tokens or 0,
     }

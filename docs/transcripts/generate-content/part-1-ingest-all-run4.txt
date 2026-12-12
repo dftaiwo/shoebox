@@ -1,0 +1,48 @@
+r33 stored             gemini-3.5-flash-lite   1.2s  
+r20 stored             gemini-3.5-flash-lite   1.3s  
+r36 stored             gemini-3.5-flash-lite   0.9s  
+r01 stored             gemini-3.5-flash-lite   2.4s  
+r30 stored             gemini-3.5-flash-lite   0.9s  
+r05 stored             gemini-3.5-flash-lite   1.0s  
+r11 stored             gemini-3.5-flash-lite   1.0s  
+r39 stored             gemini-3.5-flash-lite   1.0s  
+r24 stored             gemini-3.5-flash-lite   1.2s  
+r09 stored             gemini-3.5-flash-lite   1.3s  
+r14 stored             gemini-3.5-flash-lite   1.2s  
+r02 stored             gemini-3.5-flash-lite   1.6s  
+r42 stored             gemini-3.8-flash        8.8s  subtotal + tax + tip + fees = 2010200.0, total says 1597600.0
+r21 stored             gemini-3.5-flash-lite   1.1s  
+r34 stored             gemini-3.5-flash-lite   0.8s  
+r06 stored             gemini-3.5-flash-lite   1.1s  
+r29 possible duplicate gemini-3.5-flash-lite   1.1s  
+r03 stored             gemini-3.5-flash-lite   1.3s  
+r37 stored             gemini-3.5-flash-lite   0.8s  
+r16 stored             gemini-3.5-flash-lite   1.3s  
+r12 stored             gemini-3.5-flash-lite   1.2s  
+r41 stored             gemini-3.5-flash-lite   1.0s  
+r27 stored             gemini-3.5-flash-lite   1.2s  
+r17 stored             gemini-3.5-flash-lite   1.2s  
+r19 stored             gemini-3.5-flash-lite   1.3s  
+r18 stored             gemini-3.5-flash-lite   1.1s  
+r28 stored             gemini-3.5-flash-lite   1.2s  
+r43 stored             gemini-3.5-flash-lite   1.0s  
+r22 stored             gemini-3.5-flash-lite   1.2s  
+r31 stored             gemini-3.5-flash-lite   0.9s  
+r44 possible duplicate gemini-3.5-flash-lite   1.0s  
+r25 stored             gemini-3.5-flash-lite   1.3s  
+r35 stored             gemini-3.5-flash-lite   0.9s  
+r15 stored             gemini-3.5-flash-lite   1.5s  
+r07 stored             gemini-3.5-flash-lite   1.4s  
+r38 stored             gemini-3.5-flash-lite   0.9s  
+r40 stored             gemini-3.5-flash-lite   1.2s  
+r04 stored             gemini-3.5-flash-lite   1.6s  
+r13 stored             gemini-3.5-flash-lite   1.1s  
+r08 stored             gemini-3.5-flash-lite   1.2s  
+r23 stored             gemini-3.5-flash-lite   1.0s  
+r10 stored             gemini-3.5-flash-lite   1.2s  
+r26 stored             gemini-3.5-flash-lite   1.4s  
+r45 not a receipt      gemini-3.5-flash-lite   0.9s  
+r32 stored             gemini-3.5-flash-lite   1.0s  
+
+45 stored in 62s; escalated to the strong model: r42; needs review: none
+every stored field matches the truth

@@ -1,0 +1,9 @@
+model gemini-3.5-flash-lite, 45 receipts x 3 run(s)
+source      is_receipt   merchant       date   currency      total   category
+photo            57/57      57/57      57/57      57/57      57/57      57/57
+screenshot       30/30      28/30      30/30      30/30      30/30      30/30
+email            48/48      45/45      45/45      45/45      45/45      45/45
+all            135/135    130/132    132/132    132/132    132/132    132/132
+median 2.5s per receipt, median 1372 tokens, $0.84 per 1,000 receipts
+r29 screenshot merchant   want 'Brew & Co. Coffee' got 'BREW AND CO VI LAGOS'
+r29 screenshot merchant   want 'Brew & Co. Coffee' got 'Brew and Co VI Lagos'

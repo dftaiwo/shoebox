@@ -1,0 +1,5 @@
+default: id True
+default: retrievable by id -> completed | input stored: False
+store=False: get -> NotFoundError Error code: 404
+default      median 2.35s
+store=False  median 1.14s

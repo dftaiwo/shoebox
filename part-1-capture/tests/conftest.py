@@ -35,7 +35,7 @@ class ScriptedExtract:
     def __init__(self, by_model: dict[str, Receipt]):
         self.by_model, self.calls = by_model, []
 
-    async def __call__(self, parts, model, **_):
+    async def __call__(self, content, model, **_):
         self.calls.append(model)
         return self.by_model[model], {
             "model": model,

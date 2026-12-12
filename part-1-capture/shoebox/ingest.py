@@ -3,20 +3,18 @@
 import os
 from pathlib import Path
 
-from google.genai import types
-
 from . import store
 from .checks import check
 from .extract import extract
 
 FAST = os.environ.get("SHOEBOX_FAST_MODEL", "gemini-3.5-flash-lite")
-STRONG = os.environ.get("SHOEBOX_STRONG_MODEL", "gemini-3.8-flash")
+STRONG = os.environ.get("SHOEBOX_STRONG_MODEL", "gemini-4-hydrogen")
 FILES = Path(os.environ.get("SHOEBOX_FILES", "files"))
 
 
 async def ingest(
     db,
-    parts: list[types.Part],
+    content: list[dict],
     *,
     data: bytes,
     source: str,
@@ -27,10 +25,10 @@ async def ingest(
     if (existing := store.by_hash(db, digest)) is not None:
         return {"id": existing, "status": "already stored"}
 
-    receipt, usage = await extract(parts, model=FAST)
+    receipt, usage = await extract(content, model=FAST)
     problems = escalated_because = check(receipt)
     if problems:  # escalate once to the stronger model
-        retry, retry_usage = await extract(parts, model=STRONG)
+        retry, retry_usage = await extract(content, model=STRONG)
         retry_problems = check(retry)
         if len(retry_problems) < len(problems):
             receipt, usage, problems = retry, retry_usage, retry_problems

@@ -15,6 +15,13 @@ from shoebox.extract import MODEL, ExtractionError, extract
 from shoebox.sources import from_email, from_upload
 
 DATA = Path(__file__).resolve().parents[2] / "data"
+# USD per 1M tokens, paid Standard tier, aistudio.google.com/docs/pricing,
+# read 2026-12-12. Output prices include thinking tokens.
+PRICE = {
+    "gemini-3.5-flash-lite": (0.30, 2.50),
+    "gemini-3.8-flash": (0.75, 3.75),  # doubles on 2027-01-01
+    "gemini-4-hydrogen": (1.50, 7.50),
+}
 FIELDS = ("is_receipt", "merchant", "date", "currency", "total", "category")
 MIME = {".jpg": "image/jpeg", ".png": "image/png"}
 
@@ -39,17 +46,17 @@ def score(truth: dict, got) -> dict[str, bool]:
     return s
 
 
-def parts_for(truth: dict):
+def content_for(truth: dict):
     path = DATA / "inbox" / truth["extra"]["file"]
     if path.suffix == ".eml":
-        return from_email(path.read_bytes()).parts
+        return from_email(path.read_bytes()).content
     return from_upload(path.read_bytes(), MIME[path.suffix])
 
 
 async def run_one(truth, model, sem):
     async with sem:
         try:
-            got, usage = await extract(parts_for(truth), model=model)
+            got, usage = await extract(content_for(truth), model=model)
         except ExtractionError as e:
             return truth, None, {"error": str(e)[:200]}
         return truth, got, usage
@@ -61,7 +68,7 @@ async def main(model: str, runs: int, only: str | None) -> None:
         truths = [t for t in truths if t["id"] in only.split(",")]
     sem = asyncio.Semaphore(8)
     tally = defaultdict(lambda: defaultdict(list))
-    seconds, tokens, misses = [], [], []
+    seconds, tokens, misses, costs = [], [], [], []
     for _ in range(runs):
         results = await asyncio.gather(
             *(run_one(t, model, sem) for t in truths)
@@ -72,6 +79,11 @@ async def main(model: str, runs: int, only: str | None) -> None:
                 continue
             seconds.append(usage["seconds"])
             tokens.append(usage["tokens"])
+            p_in, p_out = PRICE.get(model, (0, 0))
+            out_tokens = usage["tokens"] - usage["input_tokens"]
+            costs.append(
+                (usage["input_tokens"] * p_in + out_tokens * p_out) / 1e6
+            )
             for f, ok in score(truth, got).items():
                 tally[truth["source"]][f].append(ok)
                 tally["all"][f].append(ok)
@@ -92,7 +104,8 @@ async def main(model: str, runs: int, only: str | None) -> None:
         print(f"{src:<11}" + "".join(f"{c:>11}" for c in cells))
     print(
         f"median {statistics.median(seconds):.1f}s per receipt, "
-        f"median {statistics.median(tokens):.0f} tokens"
+        f"median {statistics.median(tokens):.0f} tokens, "
+        f"${1000 * statistics.mean(costs):.2f} per 1,000 receipts"
     )
     print("\n".join(sorted(misses)) or "no misses")
 

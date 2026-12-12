@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoebox</title>
+<style>
+:root{--ink:#1d1b18;--muted:#6f6a62;--line:#e4ded3;--bg:#f6f2ea;--card:#fff;
+      --box:#b5835a;--green:#2f6b4f;--amber:#a86400;--red:#a8321f}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 -apple-system,"Segoe UI",Inter,sans-serif;color:var(--ink);background:var(--bg)}
+header{display:flex;align-items:center;gap:12px;padding:14px 28px;background:#2b2520;color:#f6f2ea}
+header b{font-size:19px;letter-spacing:.2px}
+.lid{width:30px;height:22px;border-radius:3px;background:var(--box);box-shadow:inset 0 5px 0 #c99a70}
+header small{margin-left:auto;color:#cfc6b8}
+main{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:22px;padding:22px 28px;max-width:1400px}
+#drop{border:2px dashed #cbbfae;border-radius:12px;padding:16px;text-align:center;color:var(--muted);background:#fbf8f2;margin-bottom:16px}
+#drop.over{border-color:var(--green);background:#eef5f0}
+#drop code{background:#efe9df;padding:1px 6px;border-radius:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #0000000f}
+th{font-size:12px;color:var(--muted);text-align:left;font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+tr{cursor:pointer}tbody tr:hover,tr.sel{background:#faf6ee}
+td.amt{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.src{font-size:12px;color:var(--muted)}
+.cat{display:inline-block;padding:1px 8px;border-radius:99px;background:#efe9df;font-size:12px}
+.st{font-size:12px;font-weight:600}
+.st.review{color:var(--amber)}.st.dup{color:var(--red)}.st.no{color:var(--muted)}.st.ok{color:var(--green)}
+aside{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 1px 2px #0000000f;align-self:start;position:sticky;top:16px}
+aside img,aside iframe{width:100%;max-height:420px;object-fit:contain;border:1px solid var(--line);border-radius:8px;background:#f3efe7}
+aside iframe{height:320px}
+aside dl{display:grid;grid-template-columns:110px 1fr;gap:4px 10px;margin:12px 0 0}
+aside dt{color:var(--muted)}aside dd{margin:0}
+.problems{margin-top:10px;padding:8px 10px;border-radius:8px;background:#fff4e0;color:#6b4300;font-size:13px}
+.empty{color:var(--muted);padding:40px;text-align:center}
+.bar{display:flex;gap:8px;margin-bottom:14px}
+.bar input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #d9d0c2;border-radius:10px;background:#fff}
+.bar button{font:inherit;font-weight:600;padding:0 16px;border:0;border-radius:10px;background:var(--green);color:#fff;cursor:pointer}
+.bar button.ghost{background:#efe9df;color:var(--ink)}
+#answer{background:var(--card);border-radius:12px;padding:14px 16px;margin-bottom:16px;box-shadow:0 1px 2px #0000000f}
+#answer:empty{display:none}
+#answer .spec{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--muted);margin-top:10px;white-space:pre-wrap}
+.arow{display:grid;grid-template-columns:150px 1fr 130px;gap:10px;align-items:center;padding:4px 0}
+.arow .track{background:#efe9df;border-radius:4px;height:14px}
+.arow .fill{background:var(--box);border-radius:4px;height:14px}
+.arow b{text-align:right;font-variant-numeric:tabular-nums}
+
+</style>
+</head>
+<body>
+<header><span class="lid"></span><b>Shoebox</b><small>Synthetic receipts · fictional merchants</small></header>
+<main>
+<section>
+  <form class="bar" id="askform"><input id="ask" placeholder="Ask: how much did I spend on transport in October?" aria-label="Ask a question about your receipts"><button>Ask</button></form>
+  <div id="answer"></div>
+  <form class="bar" id="searchform"><input id="q" placeholder="Search: coffee in October, taxi from Heathrow" aria-label="Search receipts"><button>Search</button><button type="button" class="ghost" id="all">All</button></form>
+  <div id="drop">Drop receipt photos, screenshots or PDFs here, or forward email to
+    <code>/inbound/email</code><input id="file" type="file" multiple hidden></div>
+  <table>
+    <thead><tr><th>Date</th><th>Merchant</th><th>Category</th><th>Source</th><th>Status</th><th style="text-align:right">Total</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="6" class="empty">No receipts yet</td></tr></tbody>
+  </table>
+</section>
+<aside id="detail"><div class="empty">Select a receipt</div></aside>
+</main>
+<script>
+{
+const SYM = {NGN: "₦", GBP: "£", USD: "$"};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const money = r => (SYM[r.currency] || r.currency + " ") +
+  Number(r.total).toLocaleString("en", {minimumFractionDigits: r.currency === "NGN" ? 0 : 2});
+const status = r => !r.is_receipt ? ["no", "Not a receipt"]
+  : r.duplicate_of ? ["dup", `Duplicate of #${r.duplicate_of}`]
+  : r.problems.length ? ["review", "Needs review"] : ["ok", "OK"];
+let data = [];
+
+async function load(selectId) {
+  render(await (await fetch("/api/receipts")).json());
+  if (selectId) show(selectId);
+}
+
+function show(id) {
+  const r = data.find(x => x.id === Number(id));
+  if (!r) return;
+  document.querySelectorAll("tr.sel").forEach(t => t.classList.remove("sel"));
+  document.querySelector(`tr[data-id="${r.id}"]`)?.classList.add("sel");
+  const src = `/receipts/${r.id}/file`;
+  const preview = r.mime_type.startsWith("image/") ? `<img src="${src}" alt="Original receipt">`
+    : r.mime_type === "application/pdf" ? `<iframe src="${src}"></iframe>`
+    : `<div class="problems" style="background:#efe9df;color:var(--ink)">✉ ${esc(r.filename)}</div>`;
+  const fields = [["Merchant", r.merchant], ["Date", r.date], ["Total", money(r)],
+    ["Tax", `${r.tax}${r.tax_included ? " (included)" : ""}`], ["Tip / service", r.tip], ["Fees", r.fees],
+    ["Paid by", r.payment_method], ["Category", r.category], ["Read by", r.model]];
+  document.getElementById("detail").innerHTML = `${preview}
+    <dl>${fields.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+    ${r.problems.length ? `<div class="problems">${r.problems.map(esc).join("<br>")}</div>` : ""}`;
+}
+
+async function send(files) {
+  for (const f of files) {
+    const body = new FormData();
+    body.append("file", f);
+    const res = await (await fetch("/receipts", {method: "POST", body})).json();
+    await load(res.id);
+  }
+}
+
+document.getElementById("rows").addEventListener("click", e => {
+  const tr = e.target.closest("tr[data-id]");
+  if (tr) show(tr.dataset.id);
+});
+const drop = document.getElementById("drop"), input = document.getElementById("file");
+drop.addEventListener("click", () => input.click());
+input.addEventListener("change", () => send(input.files));
+drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
+drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); send(e.dataTransfer.files); });
+
+function render(rows) {
+  data = rows;
+  const tbody = document.getElementById("rows");
+  tbody.innerHTML = rows.length ? rows.map(r => {
+    const [cls, label] = status(r);
+    return `<tr data-id="${r.id}"><td>${esc(r.date)}</td><td>${esc(r.merchant)}</td>
+      <td><span class="cat">${esc(r.category)}</span></td>
+      <td class="src">${r.source === "email" ? "✉ email" : "▣ upload"}</td>
+      <td class="st ${cls}">${esc(label)}</td><td class="amt">${r.is_receipt ? esc(money(r)) : "—"}</td></tr>`;
+  }).join("") : `<tr><td colspan="6" class="empty">Nothing found</td></tr>`;
+}
+
+document.getElementById("searchform").addEventListener("submit", async e => {
+  e.preventDefault();
+  const q = document.getElementById("q").value.trim();
+  if (!q) return load();
+  render(await (await fetch(`/api/search?q=${encodeURIComponent(q)}`)).json());
+});
+document.getElementById("all").addEventListener("click", () => { document.getElementById("q").value = ""; load(); });
+
+document.getElementById("askform").addEventListener("submit", async e => {
+  e.preventDefault();
+  const box = document.getElementById("answer");
+  box.textContent = "Thinking…";
+  const res = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({question: document.getElementById("ask").value})});
+  const body = await res.json();
+  if (!res.ok) { box.textContent = body.detail; return; }
+  const max = {};
+  body.rows.forEach(r => max[r.currency] = Math.max(max[r.currency] || 0, r.value));
+  const fmt = r => body.spec.metric === "receipt_count" ? String(r.value)
+    : money({currency: r.currency, total: r.value});
+  box.innerHTML = (body.rows.length ? body.rows.map(r => `<div class="arow"><span>${esc(r.grp === "all" ? "Total" : r.grp)} · ${esc(r.currency)}</span>
+    <div class="track"><div class="fill" style="width:${max[r.currency] ? 100 * r.value / max[r.currency] : 0}%"></div></div><b>${esc(fmt(r))}</b></div>`).join("")
+    : "No matching receipts") + `<div class="spec">${esc(JSON.stringify(body.spec))}</div>`;
+});
+load();
+}
+</script>
+</body>
+</html>

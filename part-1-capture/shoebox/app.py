@@ -56,7 +56,7 @@ async def inbound(request: Request, token: str = "") -> dict:
         raise HTTPException(403, f"{env.sender} may not file receipts")
     return await ingest(
         db,
-        env.parts,
+        env.content,
         data=raw,
         source="email",
         filename=env.subject or "email",

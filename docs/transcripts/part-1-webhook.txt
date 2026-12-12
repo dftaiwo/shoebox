@@ -1,0 +1,60 @@
+$ curl -s "localhost:8200/inbound/email?token=$SHOEBOX_INBOUND_TOKEN" -H "Content-Type: message/rfc822" --data-binary @../data/inbox/r42.eml | jq
+{
+  "id": 1,
+  "status": "stored",
+  "problems": [],
+  "duplicate_of": null,
+  "usage": {
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 1.8,
+    "tokens": 1016,
+    "input_tokens": 791,
+    "thinking_tokens": 0
+  },
+  "escalated_because": [],
+  "receipt": {
+    "is_receipt": true,
+    "merchant": "Skyward Air",
+    "date": "2026-09-29",
+    "currency": "NGN",
+    "items": [
+      {
+        "description": "Fare",
+        "quantity": 1,
+        "amount": 1185000
+      },
+      {
+        "description": "Taxes, fees and charges",
+        "quantity": 1,
+        "amount": 412600
+      }
+    ],
+    "subtotal": 1597600,
+    "tax": 0,
+    "tax_included": false,
+    "tip": 0,
+    "fees": 0,
+    "total": 1597600,
+    "payment_method": "card",
+    "category": "travel"
+  }
+}
+
+$ curl -s "localhost:8200/inbound/email?token=$SHOEBOX_INBOUND_TOKEN" -H "Content-Type: message/rfc822" --data-binary @../data/inbox/r42.eml | jq
+{
+  "id": 1,
+  "status": "already stored"
+}
+
+$ curl -s "localhost:8200/inbound/email?token=$SHOEBOX_INBOUND_TOKEN" -H "Content-Type: message/rfc822" --data-binary @../data/inbox/r45.eml | jq "{id, status, is_receipt: .receipt.is_receipt}"
+{
+  "id": 2,
+  "status": "not a receipt",
+  "is_receipt": false
+}
+
+$ curl -s "localhost:8200/inbound/email?token=wrong" -H "Content-Type: message/rfc822" --data-binary @../data/inbox/r45.eml | jq
+{
+  "detail": "bad token"
+}
+

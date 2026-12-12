@@ -1,0 +1,2 @@
+generate_content  n=58  median 1.14s  p90 1.41s
+interactions      n=58  median 2.42s  p90 2.73s
