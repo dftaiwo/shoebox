@@ -1,0 +1,16 @@
+# Run the finished Shoebox app with one command:
+#   cp .env.example part-2-search/.env      # add GOOGLE_API_KEY
+#   docker compose up --build               # http://localhost:8000
+# Load the 45 synthetic receipts (about 2 minutes, a few cents of Gemini):
+#   docker compose run --rm shoebox python scripts/ingest_all.py
+services:
+  shoebox:
+    build: part-2-search
+    env_file: part-2-search/.env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - shoebox-state:/state
+      - ./data:/data:ro
+volumes:
+  shoebox-state:

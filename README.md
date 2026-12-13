@@ -32,7 +32,22 @@ Then open http://localhost:8000.
 
 Tested with google-genai 3.9.0 in December 2026.
 
+## Run it with Docker
+
+The finished app (part 2):
+
+    cp .env.example part-2-search/.env      # add GOOGLE_API_KEY
+    docker compose up --build               # open http://localhost:8000
+    docker compose run --rm shoebox python scripts/ingest_all.py   # load the 45 receipts
+
+Or open the repo in GitHub Codespaces: add `GOOGLE_API_KEY` as a Codespaces
+secret and the dev container installs part 2.
+
 ## Regenerate the receipts
 
     uv run --no-project --with playwright==1.55.0 --with pillow==13.0.0 \
         python scripts/dataset/render.py
+
+## Licence
+
+Apache License 2.0 (see `LICENSE`). Copyright 2026 Femi TAIWO.

@@ -9,6 +9,7 @@ they would arrive. Then the stored rows are compared with data/truth.json.
 import argparse
 import asyncio
 import json
+import os
 import time
 from pathlib import Path
 
@@ -89,5 +90,5 @@ async def main(db_path: str) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--db", default="shoebox.db")
+    ap.add_argument("--db", default=os.environ.get("SHOEBOX_DB", "shoebox.db"))
     asyncio.run(main(ap.parse_args().db))

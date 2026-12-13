@@ -1,0 +1,12 @@
+{
+  "name": "Shoebox",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "postCreateCommand": "pip install --user uv==0.12.0 && cd part-2-search && uv sync",
+  "forwardPorts": [8000],
+  "secrets": {
+    "GOOGLE_API_KEY": {
+      "description": "Gemini API key from https://aistudio.google.com/apikey",
+      "documentationUrl": "https://aistudio.google.com/apikey"
+    }
+  }
+}
